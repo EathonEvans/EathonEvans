@@ -90,6 +90,15 @@ brew install EathonEvans/maclean/maclean
 [![Java](https://img.shields.io/badge/Java-845EC2?style=for-the-badge&logo=openjdk)](https://github.com/didiEvans/gpt-joy-chat)
 [![license](https://img.shields.io/github/license/didiEvans/gpt-joy-chat?style=for-the-badge&color=C49BFF)](https://github.com/didiEvans/gpt-joy-chat/blob/main/LICENSE)
 
+---
+
+## ✨ VibeCoding
+
+### 🌉 [知易 IdeaBridge](https://ideabridge.ethon-link.work/)
+
+> 独立开发者社区。和同行一起验证产品想法、展示作品、收集用户反馈，分享上线后的经验与教训。  
+> A community for indie developers to validate ideas, showcase products, and share what they learned after launch.
+
 📦 更多项目（IM、聚合平台、AI 小程序…）见 [All Repos](https://github.com/EathonEvans?tab=repositories) · more on the repo list.
 
 
