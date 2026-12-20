@@ -99,6 +99,11 @@ brew install EathonEvans/maclean/maclean
 > 独立开发者社区。和同行一起验证产品想法、展示作品、收集用户反馈，分享上线后的经验与教训。  
 > A community for indie developers to validate ideas, showcase products, and share what they learned after launch.
 
+### ✅ [卡搭子 KDAZ](https://github.com/EathonEvans/kdaz-open)
+
+> 一款开源微信小程序。给自己设提醒，和朋友组队打卡，一起坚持早睡、运动或学习。  
+> An open-source WeChat Mini Program for setting reminders and building habits with friends.
+
 📦 更多项目（IM、聚合平台、AI 小程序…）见 [All Repos](https://github.com/EathonEvans?tab=repositories) · more on the repo list.
 
 
